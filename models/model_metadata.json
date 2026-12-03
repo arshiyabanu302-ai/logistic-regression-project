@@ -1,0 +1,52 @@
+{
+  "dataset_name": "insurance_data (1).csv",
+  "total_rows": 27,
+  "train_rows": 21,
+  "test_rows": 6,
+  "target_column": "bought_insurance",
+  "target_classes": [
+    0,
+    1
+  ],
+  "class_distribution": {
+    "0": 13,
+    "1": 14
+  },
+  "input_features": [
+    "age"
+  ],
+  "numeric_features": [
+    "age"
+  ],
+  "categorical_features": [],
+  "missing_values_count": 0,
+  "feature_stats": {
+    "age": {
+      "type": "numeric",
+      "min": 18.0,
+      "max": 62.0,
+      "mean": 39.67
+    }
+  },
+  "supports_proba": true,
+  "metrics": {
+    "accuracy": 0.8333,
+    "precision": 0.75,
+    "recall": 1.0,
+    "f1_score": 0.8571,
+    "confusion_matrix": [
+      [
+        2,
+        1
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "labels": [
+      0,
+      1
+    ]
+  }
+}
